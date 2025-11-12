@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
+numpy
+pdfminer.six
+beautifulsoup4
+tqdm
+python-dotenv
+pydantic
+requests
